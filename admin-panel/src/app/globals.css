@@ -1,0 +1,29 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+:root {
+  --background: #f5f7fb;
+  --surface: #ffffff;
+  --foreground: #0f172a;
+  --primary: #1664e8;
+  --primary-soft: #edf4ff;
+  --border: #e2e8f0;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+html,
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+.leaflet-container {
+  font-family: inherit;
+  z-index: 1;
+}
